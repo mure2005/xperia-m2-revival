@@ -315,6 +315,7 @@ Pantalla: Sony Xperia M2 con Android 5.1 como móvil antiguo. Todo funcionando e
 **Windows 7 Ultimate** | PC real con Intel Atom N280 y 1 GB de RAM | Escritorio remoto (RDP) |
 **Windows XP Tablet edition** | VM en QEMU, pc con AMD 3020e y 2 GB de RAM | Escritorio Remoto (RDP) |
 **hyperOS 3.0.8.0** | VM en Android | Rustdesk |
+**MIUI 9** | VM en Android | Easycontrol (fork) |
 
 > 💡 Hasta un Atom N280 con 1 GB de RAM se deja controlar desde el Xperia M2. Y como es una edición **Enterprise**, confirma que estas ediciones funcionan como host de RDP.
 
@@ -358,6 +359,12 @@ hyperOS 3.0.8.0 en Aemulator plus controlado desde rustdesk
 
 <img width="3072" height="4096" alt="33710" src="https://github.com/user-attachments/assets/979dc3a7-99fa-45ab-afa1-f3e054e2d84a" />
 <img width="3072" height="4096" alt="33709" src="https://github.com/user-attachments/assets/7ab0e729-bf7d-48fa-bb95-a40a290fa806" />
+
+MIUI 9 desde aemulator plus:
+
+<img width="1080" height="2400" alt="19264" src="https://github.com/user-attachments/assets/1150693f-0783-48f9-9ed2-8626ee4ad9a4" />
+<img width="3072" height="4096" alt="19263" src="https://github.com/user-attachments/assets/04f3cd78-a960-40ab-bd12-dcc52136ec53" />
+<img width="3072" height="4096" alt="19262" src="https://github.com/user-attachments/assets/72c0b175-7598-4105-a7e7-1b615a20dbb0" />
 
 
 ---
