@@ -418,3 +418,4 @@ la idea del proyecto nació de una necesidad personal, en septiembre de 2026 se 
 - [Virtual Master](https://virtualmaster.app/)
 - [VPhoneGaga/VPhoneOS](https://vphoneos.com/)
 - [VMOS](https://www.vmos.com/)
+- [Aemulator plus](https://github.com/somerandomusernam2/AEmulator-Plus)
