@@ -316,6 +316,7 @@ Pantalla: Sony Xperia M2 con Android 5.1 como móvil antiguo. Todo funcionando e
 **Windows XP Tablet edition** | VM en QEMU, pc con AMD 3020e y 2 GB de RAM | Escritorio Remoto (RDP) |
 **hyperOS 3.0.8.0** | VM en Android | Rustdesk |
 **MIUI 9** | VM en Android | Easycontrol (fork) |
+**Samsung Experience Android 6** | VM en Android | Easycontrol (fork) |
 
 > 💡 Hasta un Atom N280 con 1 GB de RAM se deja controlar desde el Xperia M2. Y como es una edición **Enterprise**, confirma que estas ediciones funcionan como host de RDP.
 
@@ -367,6 +368,12 @@ MIUI 9 desde aemulator plus:
 <img width="3072" height="4096" alt="19262" src="https://github.com/user-attachments/assets/72c0b175-7598-4105-a7e7-1b615a20dbb0" />
 
 
+Samsung Experience Android 6 desde aemulator plus:
+
+<img width="3072" height="4096" alt="19531" src="https://github.com/user-attachments/assets/33d738b3-235c-4969-a4ad-9e8ababefe86" />
+<img width="1080" height="2400" alt="19529" src="https://github.com/user-attachments/assets/0a128942-5292-47e7-885a-a3c175ba4fa6" />
+
+
 ---
 
 ## 📝 Notas y problemas conocidos
@@ -398,6 +405,9 @@ MIUI 9 desde aemulator plus:
 **EL METODO FUNCIONA CON GOOGLE TV XD PUEDES CONTROLAR LA TV Y EL SISTEMA DESDE EL MÓVIL CON EASYCONTROLFORK 😂**
 
 
+NOTAS FINALES:
+
+la idea del proyecto nació de una necesidad personal, en septiembre de 2026 se me rompió el redmi 9A, que era mi teléfono secundario, entonces mi idea era usar mi redmi note 12 pro 5G principal y actual para revivir un xperia m2, y la idea funcionó
 
 ## 📜 Créditos
 
