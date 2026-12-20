@@ -322,6 +322,7 @@ Pantalla: Sony Xperia M2 con Android 5.1 como móvil antiguo. Todo funcionando e
 **hyperOS 3.0.8.0** | VM en Android | Rustdesk |
 **MIUI 9** | VM en Android | Easycontrol (fork) |
 **Samsung Experience Android 6** | VM en Android | Easycontrol (fork) |
+**OneUI 9.5 Android 17** | VM en Android (AndVM) | ScrcpyForAndroid (Modificado por mi y Claude) |
 
 > 💡 Hasta un Atom N280 con 1 GB de RAM se deja controlar desde el Xperia M2. Y como es una edición **Enterprise**, confirma que estas ediciones funcionan como host de RDP.
 
@@ -377,6 +378,11 @@ Samsung Experience Android 6 desde aemulator plus:
 
 <img width="3072" height="4096" alt="19531" src="https://github.com/user-attachments/assets/33d738b3-235c-4969-a4ad-9e8ababefe86" />
 <img width="1080" height="2400" alt="19529" src="https://github.com/user-attachments/assets/0a128942-5292-47e7-885a-a3c175ba4fa6" />
+
+OneUI 9.5 Android 17 desde AndVM:
+
+<img width="3072" height="4096" alt="15218" src="https://github.com/user-attachments/assets/0c60c88d-7cf5-492d-a417-a285b5221e47" />
+<img width="1080" height="2400" alt="15216" src="https://github.com/user-attachments/assets/03559b5a-90e1-40e0-9eae-dbf018c3e078" />
 
 
 ---
