@@ -81,7 +81,7 @@ También funciona de maravilla usando los emuladores oficiales de **Android Stud
 💡 **Ventaja:** Al usar los emuladores oficiales con KVM en Linux, el rendimiento es muy fluido y en Android 12/13 tienes transmisión de audio incluida.
 
 
-### Método Extra: usando [Aemulator Plus](https://github.com/somerandomusernam2/AEmulator-Plus/releases/download/v0.0.0.3.16/AEmulator-Plus-app.aemu.plus.apk)
+### Método Extra: usando [Aemulator Plus](https://github.com/somerandomusernam2/AEmulator-Plus/releases)
 
 es básicamente el mismo método que virtual master, la diferencia es que en este podrás probar MIUI 9, MIUI 11, ZTE Z10, etc, pero ojo, en este solo funciona la conexión desde Android 6 hasta android 9 (o 10 depende la versión)
 
