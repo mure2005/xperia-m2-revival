@@ -94,6 +94,11 @@ solo activen la opción llamada "ADB en red"
 
 # OTRA NOTA: SI NO SOLO QUIEREN APPS ACTUALES Y QUIEREN PROBAR LA MISMA VERSIÓN DE ANDROID (ANDROID 5) EN DISTINTAS CAPAS DE PERSONALIZACIÓN COMO INFINIX, MIUI, TOUCHWIZ, AOSP, MOTOROLA, ETC, TAMBIÉN PUEDEN, SOLO ACTIVEN ADB EN RED O USEN RUSTDESK
 
+### OTRO METODO: USANDO [AndVM](https://andvm.cn/app)
+
+la diferencia, con este si podras usar android 17 y otras capas como originOS, roms para miatoll y mas, solo den a la flechita que aparece abajo que despliega los botones de navegacion, den a los 3 puntitos y en debug busquen depuracion usb, activenla y abajo activen depuracion inalambrica de adb, podran conectarse usando [ScrcpyForAndroid](https://github.com/zwc456baby/ScrcpyForAndroid/releases/download/v1.7.0/scrcpy-1.7.0-r37-release.apk) o [Mi version arreglada con Claude para que funcione en android 5](https://www.mediafire.com/file/hfsxstgony7364f/scrcpy-1.7.0-api21-patched.apk/file)
+
+
 ### ✅ Resultado
 
 Ya puedes usar apps actuales desde el móvil antiguo.
