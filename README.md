@@ -420,6 +420,11 @@ NOTAS FINALES:
 
 la idea del proyecto nació de una necesidad personal, en septiembre de 2026 se me rompió el redmi 9A, que era mi teléfono secundario, entonces mi idea era usar mi redmi note 12 pro 5G principal y actual para revivir un xperia m2, y la idea funcionó
 
+
+"El legado del REDMI 9A nunca murió, lo continuaron los dispositivos que conservo, un Macbook, una pc HP, un Xperia M2 y un redmi note 12 pro 5G"
+-Murena
+
+
 ## 📜 Créditos
 
 - [EasyControl (fork)](https://github.com/daitj/Easycontrol)
